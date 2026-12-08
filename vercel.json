@@ -2,8 +2,12 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
   "functions": {
+    "server.js": {
+      "includeFiles": "{*.html,*.txt,*.css,*.js,assets/**,_next/**,uploads/**,site-defaults.json,site-content.json,admin-auth.json}",
+      "maxDuration": 30
+    },
     "api/*.js": {
-      "includeFiles": "site-defaults.json",
+      "includeFiles": "{site-defaults.json,site-content.json,admin-auth.json,*.html,*.txt,*.css,*.js,assets/**,_next/**,uploads/**}",
       "maxDuration": 30
     }
   },

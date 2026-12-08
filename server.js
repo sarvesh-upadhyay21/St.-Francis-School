@@ -227,5 +227,13 @@ async function servePage(res,file) {
 }
 const server=http.createServer((req,res)=>{ Promise.resolve(handle(req,res)).catch(err=>{ if (!res.headersSent) send(res,err.status||500,{error:err.status?err.message:'The request could not be completed.'}); else res.destroy(); }); });
 if (require.main === module) server.listen(PORT,HOST,()=>console.log(`St. Francis School site is ready at http://${HOST}:${PORT}`));
-module.exports = { handle };
+module.exports = async function vercelHandler(req, res) {
+  try {
+    await handle(req, res);
+  } catch (error) {
+    if (!res.headersSent) send(res, error.status || 500, {error: error.status ? error.message : 'The request could not be completed.'});
+    else res.destroy();
+  }
+};
+module.exports.handle = handle;
 
