@@ -1,0 +1,8 @@
+node_modules/
+
+# Environment and secret configuration
+.env
+.env.*
+
+# Local runtime uploads and generated files
+uploads/

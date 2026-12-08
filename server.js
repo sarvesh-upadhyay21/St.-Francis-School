@@ -50,9 +50,15 @@ async function blobClient() {
 }
 async function readStoredJson(localFile, blobPath, fallback) {
   if (process.env.VERCEL) {
-    const { get } = await blobClient();
-    const blob = await get(blobPath, { access: 'private' });
-    return blob ? JSON.parse(await new Response(blob.stream).text()) : fallback;
+    try {
+      const { get } = await blobClient();
+      const blob = await get(blobPath, { access: 'private' });
+      if (!blob) return fallback;
+      return JSON.parse(await new Response(blob.stream).text());
+    } catch (error) {
+      console.error(`Unable to read ${blobPath}:`, error);
+      return fallback;
+    }
   }
   try { return JSON.parse(await fs.promises.readFile(localFile, 'utf8')); }
   catch (error) { if (error.code === 'ENOENT') return fallback; throw error; }
@@ -60,24 +66,31 @@ async function readStoredJson(localFile, blobPath, fallback) {
 async function writeStoredJson(localFile, blobPath, value) {
   const data = JSON.stringify(value, null, 2) + '\n';
   if (process.env.VERCEL) {
-    const { put } = await blobClient();
-    await put(blobPath, data, { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json' });
-    return;
+    try {
+      const { put } = await blobClient();
+      await put(blobPath, data, { access: 'private', addRandomSuffix: false, allowOverwrite: true, contentType: 'application/json' });
+      return;
+    } catch (error) {
+      console.error(`Unable to write ${blobPath}:`, error);
+      throw Object.assign(new Error('Admin storage is not connected. Configure Vercel Blob and try again.'), { status:503 });
+    }
   }
   await fs.promises.writeFile(localFile, data, 'utf8');
 }
 async function createAdminAuth(localFile, blobPath, value) {
   if (process.env.VERCEL) {
-    const { put } = await blobClient();
-    await put(blobPath, JSON.stringify(value), { access: 'private', addRandomSuffix: false, contentType: 'application/json' });
-    return;
+    try {
+      const { put } = await blobClient();
+      await put(blobPath, JSON.stringify(value), { access: 'private', addRandomSuffix: false, contentType: 'application/json' });
+      return;
+    } catch (error) {
+      console.error(`Unable to create ${blobPath}:`, error);
+      throw Object.assign(new Error('Admin storage is not connected. Configure Vercel Blob and try again.'), { status:503 });
+    }
   }
   await fs.promises.writeFile(localFile, JSON.stringify(value), { flag: 'wx', mode: 0o600 });
 }
 async function getAdminAuth() {
-  if (process.env.VERCEL) {
-    return readStoredJson(AUTH_FILE, 'private/admin-auth.json', null);
-  }
   return readStoredJson(AUTH_FILE, 'private/admin-auth.json', null);
 }
 
