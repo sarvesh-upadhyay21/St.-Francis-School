@@ -1,0 +1,578 @@
+{
+  "school": {
+    "name": "St. Francis School",
+    "tagline": "",
+    "address": "St. Francis school Shiva colony Basti UP",
+    "phone": "+91 8167006253",
+    "email": "info@stfrancisbasti.com",
+    "logo": "/assets/logo.png"
+  },
+  "home": {
+    "headline": "Make A Brighter Future For Your Child",
+    "intro": "Choosing the right school for your child is one of the most important decisions you will make as a parent.",
+    "heroImage": "/assets/img/carousel-2.jpg",
+    "secondarySlides": [
+      {
+        "headline": "St.Francis, The Best School For Your Child.",
+        "intro": "St. Francis School stands out as a beacon of excellence in education, nurturing young minds with a perfect blend of academic rigor, holistic development, and strong values.",
+        "image": "/assets/img/banner-2027-28-final.png"
+      },
+      {
+        "headline": "St.Francis, The Best School For Your Child.",
+        "intro": "St. Francis School stands out as a beacon of excellence in education, nurturing young minds with a perfect blend of academic rigor, holistic development, and strong values.",
+        "image": "/assets/img/carousel-1.jpg"
+      }
+    ],
+    "facilitiesHeading": "School Facilities",
+    "facilities": [
+      {
+        "title": "School Vehicle",
+        "description": "Transportation specifically designated for the safe and efficient commuting of students,staff, and sometimes other school-related personnel."
+      },
+      {
+        "title": "Playground",
+        "description": "Offering students a dedicated space for outdoor activities, recreation, and physical development."
+      },
+      {
+        "title": "Extracurricular Activities",
+        "description": "Essential aspect of school life, complementing academic learning by fostering holistic development."
+      },
+      {
+        "title": "Positive Learning",
+        "description": "Environment where students can thrive academically, emotionally, and socially."
+      }
+    ],
+    "aboutHeading": "Learn More About Our Work And Our Cultural Activities",
+    "aboutText": "At our school, we believe education goes beyond textbooks and classrooms. It encompasses real-world experiences, creativity, and cultural awareness.",
+    "aboutMoreText": "We nurture students into well-rounded individuals by combining academics with creativity, Our programs are designed to celebrate individuality while fostering teamwork and collaboration,Cultural activities serve as a platform for students to discover their passions and talents.",
+    "aboutImage": "/assets/img/about-1.jpg",
+    "teacherHeading": "Become A Teacher",
+    "teacherText": "At our school, we are committed to providing a nurturing and dynamic environment for educators who share a passion for teaching and personal growth.",
+    "teacherImage": "/assets/img/call-to-action.jpg",
+    "classesHeading": "School Classes",
+    "classesText": "At our school, we offer a well-structured curriculum that caters to the holistic development of students. Our classes are designed to foster curiosity, creativity, and a love for learning, ensuring that every student reaches their full potential.",
+    "appointmentHeading": "Make Appointment",
+    "founderVoiceHeading": "Founder Voice",
+    "founderVoiceText": "At the heart of our school is the vision and dedication of our founder. A passionate educator and visionary leader, established this institution with the mission of providing quality education that nurtures young minds and empowers them to excel in every aspect of life.",
+    "founderImage": "/assets/img/Sanu_Sir.jpg",
+    "testimonialsHeading": "Parents Say!",
+    "testimonialsText": "We value the trust and support of parents, as their feedback reflects the impact of our educational efforts. Here are some heartfelt testimonials from parents who have experienced the growth and success of their children in our school:"
+  },
+  "about": {
+    "heading": "Learn More About Our Work And Our Cultural Activities",
+    "text": "At our school, we believe education goes beyond textbooks and classrooms. It encompasses real-world experiences, creativity, and cultural awareness.",
+    "moreText": "We nurture students into well-rounded individuals by combining academics with creativity, Our programs are designed to celebrate individuality while fostering teamwork and collaboration,Cultural activities serve as a platform for students to discover their passions and talents.",
+    "founderName": "Sanu Antony",
+    "founderRole": "Founder",
+    "founderImage": "/assets/img/Sanu_Sir.jpg",
+    "founderVoiceHeading": "Founder Voice",
+    "founderVoiceText": "At the heart of our school is the vision and dedication of our founder. A passionate educator and visionary leader, established this institution with the mission of providing quality education that nurtures young minds and empowers them to excel in every aspect of life.",
+    "team": [
+      {
+        "name": "Sanu Antony",
+        "role": "Founder",
+        "image": "/assets/img/team-1.jpg"
+      },
+      {
+        "name": "Susmita Sanu",
+        "role": "Director",
+        "image": "/assets/img/team-2.jpg"
+      }
+    ],
+    "visionHeading": "Our Vision",
+    "visionItems": [
+      "Intellectually Informed, Academic excellence, Competence, Relevance, Critical thinking etc.",
+      "Trained in creativity (perfecting various skill.)",
+      "Culturally upright (Pursuit of virtues like love, hard work, truthfulness, optimisim, respect for nature and fellow human beings.)",
+      "Physical and Social Growth.",
+      "Emotionally Balaced."
+    ],
+    "missionHeading": "Our Mission",
+    "missionItems": [
+      "Good Citizen of India (Votaries of National Integration.)",
+      "Dynamic Agents of Social Changes (Catalysts of Social Transformation.)",
+      "Ambassadors of Universal Brotherhood"
+    ]
+  },
+  "classes": [
+    {
+      "title": "Art & Drawing",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-1.jpg",
+      "sourceImage": "/assets/img/classes-1.jpg"
+    },
+    {
+      "title": "Color Management",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-2.jpg",
+      "sourceImage": "/assets/img/classes-2.jpg"
+    },
+    {
+      "title": "Athletic & Dance",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-3.jpg",
+      "sourceImage": "/assets/img/classes-3.jpg"
+    },
+    {
+      "title": "Language & Speaking",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-4.jpg",
+      "sourceImage": "/assets/img/classes-4.jpg"
+    },
+    {
+      "title": "Religion & History",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-5.jpg",
+      "sourceImage": "/assets/img/classes-5.jpg"
+    },
+    {
+      "title": "General Knowledge",
+      "age": "",
+      "description": "",
+      "image": "/assets/img/classes-6.jpg",
+      "sourceImage": "/assets/img/classes-6.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "sourceImage": "/assets/gallery/N25.jpg",
+      "image": "/assets/gallery/N25.jpg",
+      "caption": "N25"
+    },
+    {
+      "sourceImage": "/assets/gallery/N24.jpg",
+      "image": "/assets/gallery/N24.jpg",
+      "caption": "N24"
+    },
+    {
+      "sourceImage": "/assets/gallery/N23.jpg",
+      "image": "/assets/gallery/N23.jpg",
+      "caption": "N23"
+    },
+    {
+      "sourceImage": "/assets/gallery/N22.jpg",
+      "image": "/assets/gallery/N22.jpg",
+      "caption": "N22"
+    },
+    {
+      "sourceImage": "/assets/gallery/N21.jpg",
+      "image": "/assets/gallery/N21.jpg",
+      "caption": "N21"
+    },
+    {
+      "sourceImage": "/assets/gallery/N20.jpg",
+      "image": "/assets/gallery/N20.jpg",
+      "caption": "N20"
+    },
+    {
+      "sourceImage": "/assets/gallery/N19.jpg",
+      "image": "/assets/gallery/N19.jpg",
+      "caption": "N19"
+    },
+    {
+      "sourceImage": "/assets/gallery/N18.jpg",
+      "image": "/assets/gallery/N18.jpg",
+      "caption": "N18"
+    },
+    {
+      "sourceImage": "/assets/gallery/N17.jpg",
+      "image": "/assets/gallery/N17.jpg",
+      "caption": "N17"
+    },
+    {
+      "sourceImage": "/assets/gallery/N16.jpg",
+      "image": "/assets/gallery/N16.jpg",
+      "caption": "N16"
+    },
+    {
+      "sourceImage": "/assets/gallery/N15.jpg",
+      "image": "/assets/gallery/N15.jpg",
+      "caption": "N15"
+    },
+    {
+      "sourceImage": "/assets/gallery/N14.jpg",
+      "image": "/assets/gallery/N14.jpg",
+      "caption": "N14"
+    },
+    {
+      "sourceImage": "/assets/gallery/N13.jpg",
+      "image": "/assets/gallery/N13.jpg",
+      "caption": "N13"
+    },
+    {
+      "sourceImage": "/assets/gallery/N12.jpg",
+      "image": "/assets/gallery/N12.jpg",
+      "caption": "N12"
+    },
+    {
+      "sourceImage": "/assets/gallery/N11.jpg",
+      "image": "/assets/gallery/N11.jpg",
+      "caption": "N11"
+    },
+    {
+      "sourceImage": "/assets/gallery/N10.jpg",
+      "image": "/assets/gallery/N10.jpg",
+      "caption": "N10"
+    },
+    {
+      "sourceImage": "/assets/gallery/N9.jpg",
+      "image": "/assets/gallery/N9.jpg",
+      "caption": "N9"
+    },
+    {
+      "sourceImage": "/assets/gallery/N8.jpg",
+      "image": "/assets/gallery/N8.jpg",
+      "caption": "N8"
+    },
+    {
+      "sourceImage": "/assets/gallery/N7.jpg",
+      "image": "/assets/gallery/N7.jpg",
+      "caption": "N7"
+    },
+    {
+      "sourceImage": "/assets/gallery/N6.jpg",
+      "image": "/assets/gallery/N6.jpg",
+      "caption": "N6"
+    },
+    {
+      "sourceImage": "/assets/gallery/N5.jpg",
+      "image": "/assets/gallery/N5.jpg",
+      "caption": "N5"
+    },
+    {
+      "sourceImage": "/assets/gallery/N4.jpg",
+      "image": "/assets/gallery/N4.jpg",
+      "caption": "N4"
+    },
+    {
+      "sourceImage": "/assets/gallery/N3.jpg",
+      "image": "/assets/gallery/N3.jpg",
+      "caption": "N3"
+    },
+    {
+      "sourceImage": "/assets/gallery/N2.jpg",
+      "image": "/assets/gallery/N2.jpg",
+      "caption": "N2"
+    },
+    {
+      "sourceImage": "/assets/gallery/N1.jpg",
+      "image": "/assets/gallery/N1.jpg",
+      "caption": "N1"
+    },
+    {
+      "sourceImage": "/assets/gallery/48.jpg",
+      "image": "/assets/gallery/48.jpg",
+      "caption": "48"
+    },
+    {
+      "sourceImage": "/assets/gallery/47.jpg",
+      "image": "/assets/gallery/47.jpg",
+      "caption": "47"
+    },
+    {
+      "sourceImage": "/assets/gallery/46.jpg",
+      "image": "/assets/gallery/46.jpg",
+      "caption": "46"
+    },
+    {
+      "sourceImage": "/assets/gallery/45.jpg",
+      "image": "/assets/gallery/45.jpg",
+      "caption": "45"
+    },
+    {
+      "sourceImage": "/assets/gallery/44.jpg",
+      "image": "/assets/gallery/44.jpg",
+      "caption": "44"
+    },
+    {
+      "sourceImage": "/assets/gallery/43.jpg",
+      "image": "/assets/gallery/43.jpg",
+      "caption": "43"
+    },
+    {
+      "sourceImage": "/assets/gallery/42.jpg",
+      "image": "/assets/gallery/42.jpg",
+      "caption": "42"
+    },
+    {
+      "sourceImage": "/assets/gallery/41.jpg",
+      "image": "/assets/gallery/41.jpg",
+      "caption": "41"
+    },
+    {
+      "sourceImage": "/assets/gallery/40.jpg",
+      "image": "/assets/gallery/40.jpg",
+      "caption": "40"
+    },
+    {
+      "sourceImage": "/assets/gallery/39.jpg",
+      "image": "/assets/gallery/39.jpg",
+      "caption": "39"
+    },
+    {
+      "sourceImage": "/assets/gallery/38.jpg",
+      "image": "/assets/gallery/38.jpg",
+      "caption": "38"
+    },
+    {
+      "sourceImage": "/assets/gallery/37.jpg",
+      "image": "/assets/gallery/37.jpg",
+      "caption": "37"
+    },
+    {
+      "sourceImage": "/assets/gallery/36.jpg",
+      "image": "/assets/gallery/36.jpg",
+      "caption": "36"
+    },
+    {
+      "sourceImage": "/assets/gallery/35.jpg",
+      "image": "/assets/gallery/35.jpg",
+      "caption": "35"
+    },
+    {
+      "sourceImage": "/assets/gallery/34.jpg",
+      "image": "/assets/gallery/34.jpg",
+      "caption": "34"
+    },
+    {
+      "sourceImage": "/assets/gallery/33.jpg",
+      "image": "/assets/gallery/33.jpg",
+      "caption": "33"
+    },
+    {
+      "sourceImage": "/assets/gallery/32.jpg",
+      "image": "/assets/gallery/32.jpg",
+      "caption": "32"
+    },
+    {
+      "sourceImage": "/assets/gallery/29.jpg",
+      "image": "/assets/gallery/29.jpg",
+      "caption": "29"
+    },
+    {
+      "sourceImage": "/assets/gallery/28.jpg",
+      "image": "/assets/gallery/28.jpg",
+      "caption": "28"
+    },
+    {
+      "sourceImage": "/assets/gallery/27.jpg",
+      "image": "/assets/gallery/27.jpg",
+      "caption": "27"
+    },
+    {
+      "sourceImage": "/assets/gallery/26.jpg",
+      "image": "/assets/gallery/26.jpg",
+      "caption": "26"
+    },
+    {
+      "sourceImage": "/assets/gallery/25.jpg",
+      "image": "/assets/gallery/25.jpg",
+      "caption": "25"
+    },
+    {
+      "sourceImage": "/assets/gallery/24.jpg",
+      "image": "/assets/gallery/24.jpg",
+      "caption": "24"
+    },
+    {
+      "sourceImage": "/assets/gallery/23.jpg",
+      "image": "/assets/gallery/23.jpg",
+      "caption": "23"
+    },
+    {
+      "sourceImage": "/assets/gallery/21.jpg",
+      "image": "/assets/gallery/21.jpg",
+      "caption": "21"
+    },
+    {
+      "sourceImage": "/assets/gallery/20.jpg",
+      "image": "/assets/gallery/20.jpg",
+      "caption": "20"
+    },
+    {
+      "sourceImage": "/assets/gallery/18.jpg",
+      "image": "/assets/gallery/18.jpg",
+      "caption": "18"
+    },
+    {
+      "sourceImage": "/assets/gallery/17.jpg",
+      "image": "/assets/gallery/17.jpg",
+      "caption": "17"
+    },
+    {
+      "sourceImage": "/assets/gallery/16.jpg",
+      "image": "/assets/gallery/16.jpg",
+      "caption": "16"
+    },
+    {
+      "sourceImage": "/assets/gallery/15.jpg",
+      "image": "/assets/gallery/15.jpg",
+      "caption": "15"
+    },
+    {
+      "sourceImage": "/assets/gallery/14.jpg",
+      "image": "/assets/gallery/14.jpg",
+      "caption": "14"
+    },
+    {
+      "sourceImage": "/assets/gallery/13.jpg",
+      "image": "/assets/gallery/13.jpg",
+      "caption": "13"
+    },
+    {
+      "sourceImage": "/assets/gallery/12.jpg",
+      "image": "/assets/gallery/12.jpg",
+      "caption": "12"
+    },
+    {
+      "sourceImage": "/assets/gallery/11.jpg",
+      "image": "/assets/gallery/11.jpg",
+      "caption": "11"
+    },
+    {
+      "sourceImage": "/assets/gallery/10.jpg",
+      "image": "/assets/gallery/10.jpg",
+      "caption": "10"
+    },
+    {
+      "sourceImage": "/assets/gallery/9.jpg",
+      "image": "/assets/gallery/9.jpg",
+      "caption": "9"
+    },
+    {
+      "sourceImage": "/assets/gallery/8.jpg",
+      "image": "/assets/gallery/8.jpg",
+      "caption": "8"
+    },
+    {
+      "sourceImage": "/assets/gallery/7.jpg",
+      "image": "/assets/gallery/7.jpg",
+      "caption": "7"
+    },
+    {
+      "sourceImage": "/assets/gallery/6.jpg",
+      "image": "/assets/gallery/6.jpg",
+      "caption": "6"
+    },
+    {
+      "sourceImage": "/assets/gallery/5.jpg",
+      "image": "/assets/gallery/5.jpg",
+      "caption": "5"
+    },
+    {
+      "sourceImage": "/assets/gallery/4.jpg",
+      "image": "/assets/gallery/4.jpg",
+      "caption": "4"
+    },
+    {
+      "sourceImage": "/assets/gallery/3.jpg",
+      "image": "/assets/gallery/3.jpg",
+      "caption": "3"
+    },
+    {
+      "sourceImage": "/assets/gallery/1.jpg",
+      "image": "/assets/gallery/1.jpg",
+      "caption": "1"
+    }
+  ],
+  "team": [
+    {
+      "name": "Sanu Antony",
+      "role": "Founder",
+      "image": "/assets/img/team-1.jpg",
+      "sourceImage": "/assets/img/team-1.jpg"
+    },
+    {
+      "name": "Susmita Sanu",
+      "role": "Director",
+      "image": "/assets/img/team-2.jpg",
+      "sourceImage": "/assets/img/team-2.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "With my experience an excellent school in basti, excellent academic and extra curricular activities, most important well oriented and good discipline.",
+      "name": "Dr. Richa Ojha",
+      "role": "",
+      "image": "/assets/testimonials/t-person-1.jpg",
+      "sourceImage": "/assets/testimonials/t-person-1.jpg"
+    },
+    {
+      "quote": "St francis school has given my Son a great scope to grow. I am delighted to see the transformation in my child since joining school. We r very happy and saticefied.",
+      "name": "Dr. Anand Kumar Mishra",
+      "role": "(medical superintendent) CHC Rudhauli & CHC Gaur",
+      "image": "/assets/testimonials/t-person-2.jpg",
+      "sourceImage": "/assets/testimonials/t-person-2.jpg"
+    },
+    {
+      "quote": "St francis school teaching staff is approachable, skilled, and dedicated. They make learning engaging and create a bond with students that fosters confidence and growth.",
+      "name": "Sonu Yadav",
+      "role": "Govt. Teacher",
+      "image": "/assets/testimonials/t-person-3.jpg",
+      "sourceImage": "/assets/testimonials/t-person-3.jpg"
+    },
+    {
+      "quote": "St. Francis School is excellent in all areas, spacially providing numerous opportunities for children. Very well-planned and organized academic programs. Great effort by all teachers. I am very grateful to all teachers, co-ordinators, and the principal. My child is being prepared very well. I feel that my decision to send my child to \"St. Francis School\" was correct. Keep it up! I wish \"St. Francis School \" all the best for its future endeavors.",
+      "name": "Yashoda Singh",
+      "role": "Sub Inspector",
+      "image": "/assets/testimonials/t-person-4.jpg",
+      "sourceImage": "/assets/testimonials/t-person-4.jpg"
+    },
+    {
+      "quote": "The education process of the school is practical and completely based on kinesthetic way of learning.The child in very initial phase of education is growing in multiple fields of life...(education,music,social behaviour and expressing self)",
+      "name": "Profession Trainer",
+      "role": "(marketing and music )",
+      "image": "/assets/testimonials/t-person-5.jpg",
+      "sourceImage": "/assets/testimonials/t-person-5.jpg"
+    },
+    {
+      "quote": "I would like to take this privilege to congratulate the management of the school for its endless efforts. We are really feeling proud for dedicated teachers, a nurturing environment, engaging curriculum, excellent academic progress, fun extracurricular activities, strong focus on character development, and a sense of community where child feels happy and supported to learn and grow. I am very grateful to acknowledge that my child is being groomed very well.",
+      "name": "S.N.Singh",
+      "role": "Retd. AGM, Baroda U.P. Bank",
+      "image": "/assets/testimonials/t-person-6.jpg",
+      "sourceImage": "/assets/testimonials/t-person-6.jpg"
+    },
+    {
+      "quote": "I wanted to take a moment to express my heartfelt appreciation for the wonderful work the St. Francis School is doing. The dedication, guidance, and support have helped my child grow and thrive in a nurturing environment. Thank you for all that you do!",
+      "name": "Anurag Mishra",
+      "role": "Assistant General Manager, Vodafone Idea Limited",
+      "image": "/assets/testimonials/t-person-7.jpg",
+      "sourceImage": "/assets/testimonials/t-person-7.jpg"
+    },
+    {
+      "quote": "St. Francis School, Basti, is excelling in all fields, especially in providing extensive exposure to children. The academic program is very well-planned and organized. I truly appreciate the hard work and dedication of all the teachers, and I am especially grateful to Susmita Ma'am (Principal). My children are being groomed exceptionally well, and I feel confident that sending my child to St. Francis School was the right decision. Keep up the great work! Wishing St. Francis School continued success and growth.",
+      "name": "Gaurav Sethi",
+      "role": "Area Manager Bharti Airtel Ltd",
+      "image": "/assets/testimonials/t-person-8.jpg",
+      "sourceImage": "/assets/testimonials/t-person-8.jpg"
+    },
+    {
+      "quote": "My child has grown tremendously, not just academically but also socially and emotionally.The school's emphasis on holistic education is remarkable.",
+      "name": "Manoj Tyagi",
+      "role": "Software Engineer",
+      "image": "/assets/testimonials/t-person-9.jpg",
+      "sourceImage": "/assets/testimonials/t-person-9.jpg"
+    },
+    {
+      "quote": "St Francis School emphasizes on a multidimensional development where not only academic development but also physical, mental, social and character development is emphasized.I am very impressed with the education here and my child's multi-faceted talent has developed, for which I thank the Principal and the Manager of the school.",
+      "name": "Subhavan Verma",
+      "role": "Govt teacher",
+      "image": "/assets/testimonials/t-person-10.jpg",
+      "sourceImage": "/assets/testimonials/t-person-10.jpg"
+    }
+  ],
+  "contact": {
+    "pageHeading": "Contact Us",
+    "heading": "Get In Touch",
+    "text": "We’d love to hear from you! Feel free to reach out for inquiries, collaborations, or support.",
+    "address": "St. Francis School Shiva Colony Basti UP",
+    "phone": "+91 8167006253",
+    "email": "info@stfrancisbasti.com",
+    "mapLink": "https://maps.google.com/?q=Shiva+Colony+Basti+Uttar+Pradesh"
+  }
+}
